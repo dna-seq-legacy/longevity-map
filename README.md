@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This is a legacy repository.** It is archived and no longer maintained.
+> - For current repositories, go to [github.com/dna-seq](https://github.com/dna-seq).
+> - For the current major version of Just-DNA-Seq, use [just-dna-lite](https://github.com/dna-seq/just-dna-lite).
+
 # Longevity Map, new edition
 
 This is a website which you can use to find the information about different human genetic variants associated with longevity (based on [LongevityMap](https://genomics.senescence.info/longevity/) by João Pedro group). Currently in the development stage.
